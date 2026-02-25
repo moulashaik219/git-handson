@@ -1,1 +1,2 @@
-this is my first msg commit
+checking git push from local machine
+
